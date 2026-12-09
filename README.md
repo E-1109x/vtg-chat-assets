@@ -1,0 +1,2 @@
+# vtg-chat-assets
+vtg
